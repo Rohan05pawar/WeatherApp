@@ -1,0 +1,20 @@
+@import "tailwindcss";
+@import url(../public/images/vecteezy_sunny-sky-background-pastel-clouds-and-sun-illustration-for_67449834.jpg);
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  /* line-height: 1.5; */
+  font-weight: 400;
+}
+
+.app{
+  background-image: url(../public/images/vecteezy_sunny-sky-background-pastel-clouds-and-sun-illustration-for_67449834.jpg);
+  background-position: center;
+  background-size: cover;
+}
+
+@layer utilities{
+  .no-scrollbar::-webkit-scrollbar{
+    display: none;
+  }
+}
